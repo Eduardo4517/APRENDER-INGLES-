@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The British Way — Aprenda Inglês Britânico</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=IM+Fell+English:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f5f0e8;
+    --dark: #1a1410;
+    --red: #c0392b;
+    --gold: #b8962e;
+    --navy: #1e2d52;
+    --ink: #2c2416;
+    --muted: #8a7d6a;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'IM Fell English', serif;
+    overflow-x: hidden;
+  }
+
+  /* HEADER */
+  header {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .header-stripe {
+    height: 6px;
+    background: repeating-linear-gradient(90deg, var(--red) 0, var(--red) 33%, var(--cream) 33%, var(--cream) 66%, var(--red) 66%);
+  }
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .logo-area h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 900;
+    letter-spacing: -1px;
+    line-height: 1;
+    color: var(--cream);
+  }
+
+  .logo-area h1 span {
+    color: var(--gold);
+  }
+
+  .logo-area p {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 0.3rem;
+  }
+
+  .flag {
+    font-size: 3.5rem;
+    animation: sway 4s ease-in-out infinite;
+    transform-origin: left center;
+  }
+
+  @keyframes sway {
+    0%, 100% { transform: rotate(-2deg); }
+    50% { transform: rotate(2deg); }
+  }
+
+  nav {
+    background: var(--dark);
+    padding: 0.8rem 3rem;
+    display: flex;
+    gap: 2rem;
+    max-width: 100%;
+    overflow-x: auto;
+    border-bottom: 2px solid var(--gold);
+  }
+
+  nav a {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s;
+    cursor: pointer;
+    padding: 0.2rem 0;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+  }
+
+  nav a:hover, nav a.active {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+  }
+
+  /* HERO */
+  .hero {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 3rem 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .hero-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: var(--navy);
+    margin-bottom: 1rem;
+  }
+
+  .hero-text h2 em {
+    color: var(--red);
+    font-style: italic;
+  }
+
+  .hero-text p {
+    font-size: 1.1rem;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--cream);
+    padding: 0.9rem 2.2rem;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: none;
+    border: 2px solid var(--navy);
+  }
+
+  .btn-primary:hover {
+    background: transparent;
+    color: var(--navy);
+  }
+
+  .hero-card {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+    border-left: 5px solid var(--gold);
+  }
+
+  .hero-card::before {
+    content: '"';
+    position: absolute;
+    top: -1rem;
+    right: 1rem;
+    font-family: 'Playfair Display', serif;
+    font-size: 10rem;
+    color: rgba(255,255,255,0.05);
+    line-height: 1;
+  }
+
+  .hero-card .word {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--gold);
+  }
+
+  .hero-card .phonetic {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 0.3rem 0;
+  }
+
+  .hero-card .definition {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin: 1rem 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 1rem;
+  }
+
+  .hero-card .example {
+    font-style: italic;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .tag {
+    display: inline-block;
+    background: var(--red);
+    color: white;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0.2rem 0.6rem;
+    margin-bottom: 0.8rem;
+  }
+
+  /* SECTIONS */
+  .section {
+    display: none;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 3rem 4rem;
+  }
+
+  .section.active { display: block; }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--navy);
+    margin-bottom: 0.3rem;
+  }
+
+  .section-subtitle {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #ddd;
+  }
+
+  /* VOCABULARY GRID */
+  .vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .vocab-card {
+    background: white;
+    border: 1px solid #e0d8cc;
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .vocab-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 100%; height: 3px;
+    background: var(--navy);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s;
+  }
+
+  .vocab-card:hover { box-shadow: 4px 4px 0 var(--navy); transform: translate(-2px, -2px); }
+  .vocab-card:hover::after { transform: scaleX(1); }
+
+  .vocab-card .brit { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 700; color: var(--navy); }
+  .vocab-card .amer { font-family: 'Space Mono', monospace; font-size: 0.75rem; color: var(--muted); margin: 0.3rem 0; }
+  .vocab-card .meaning { font-size: 0.9rem; color: var(--ink); line-height: 1.5; margin-top: 0.5rem; }
+  .vocab-card .cat {
+    display: inline-block;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0.15rem 0.5rem;
+    border: 1px solid;
+    margin-bottom: 0.5rem;
+  }
+  .vocab-card .cat.slang { color: var(--red); border-color: var(--red); }
+  .vocab-card .cat.formal { color: var(--navy); border-color: var(--navy); }
+  .vocab-card .cat.casual { color: var(--gold); border-color: var(--gold); }
+
+  /* PRONUNCIATION */
+  .phon-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .phon-card {
+    background: white;
+    border: 1px solid #e0d8cc;
+    padding: 1.5rem;
+  }
+
+  .phon-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: var(--navy);
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 0.5rem;
+  }
+
+  .phon-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.6rem 0;
+    border-bottom: 1px dashed #e0d8cc;
+    font-size: 0.95rem;
+  }
+
+  .phon-row:last-child { border-bottom: none; }
+  .phon-brit { font-family: 'Playfair Display', serif; font-weight: 700; color: var(--navy); }
+  .phon-us { color: var(--muted); font-style: italic; font-size: 0.85rem; }
+  .phon-ipa { font-family: 'Space Mono', monospace; font-size: 0.8rem; color: var(--red); }
+
+  /* QUIZ */
+  .quiz-container {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .quiz-progress {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .progress-dot {
+    width: 30px; height: 6px;
+    background: #e0d8cc;
+    transition: background 0.3s;
+  }
+
+  .progress-dot.done { background: var(--navy); }
+  .progress-dot.current { background: var(--gold); }
+
+  .quiz-question {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 2.5rem;
+    margin-bottom: 1.5rem;
+    border-left: 5px solid var(--gold);
+  }
+
+  .quiz-question h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .quiz-question p {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .quiz-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .quiz-option {
+    background: white;
+    border: 2px solid #e0d8cc;
+    padding: 1rem 1.2rem;
+    cursor: pointer;
+    font-family: 'IM Fell English', serif;
+    font-size: 1rem;
+    text-align: left;
+    transition: all 0.2s;
+    color: var(--ink);
+  }
+
+  .quiz-option:hover { border-color: var(--navy); background: #f0eee8; }
+  .quiz-option.correct { background: #e8f5e9; border-color: #2e7d32; color: #2e7d32; }
+  .quiz-option.wrong { background: #ffebee; border-color: var(--red); color: var(--red); }
+
+  .quiz-feedback {
+    margin-top: 1rem;
+    padding: 1rem;
+    font-size: 0.95rem;
+    display: none;
+  }
+
+  .quiz-feedback.show { display: block; }
+  .quiz-feedback.correct { background: #e8f5e9; color: #2e7d32; border-left: 4px solid #2e7d32; }
+  .quiz-feedback.wrong { background: #ffebee; color: var(--red); border-left: 4px solid var(--red); }
+
+  .btn-next {
+    margin-top: 1.5rem;
+    display: none;
+    background: var(--navy);
+    color: var(--cream);
+    border: none;
+    padding: 0.8rem 2rem;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 2px solid var(--navy);
+  }
+
+  .btn-next.show { display: block; }
+  .btn-next:hover { background: transparent; color: var(--navy); }
+
+  .score-display {
+    text-align: center;
+    padding: 3rem;
+    background: var(--navy);
+    color: var(--cream);
+    margin-top: 2rem;
+  }
+
+  .score-display .score-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    font-weight: 900;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .score-display h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin: 0.5rem 0;
+  }
+
+  .score-display p { color: var(--muted); margin-bottom: 1.5rem; }
+
+  /* EXPRESSIONS */
+  .expr-list { display: flex; flex-direction: column; gap: 1.2rem; }
+
+  .expr-item {
+    background: white;
+    border: 1px solid #e0d8cc;
+    padding: 1.2rem 1.5rem;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 1.5rem;
+    align-items: center;
+    transition: all 0.2s;
+  }
+
+  .expr-item:hover { box-shadow: 3px 3px 0 var(--navy); transform: translate(-1px, -1px); }
+
+  .expr-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 900;
+    color: #e0d8cc;
+    line-height: 1;
+  }
+
+  .expr-text { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; color: var(--navy); }
+  .expr-meaning { font-size: 0.9rem; color: var(--muted); margin-top: 0.3rem; }
+  .expr-example { font-style: italic; font-size: 0.85rem; color: var(--ink); margin-top: 0.4rem; }
+
+  .expr-level {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0.2rem 0.6rem;
+    background: var(--navy);
+    color: var(--cream);
+    white-space: nowrap;
+    align-self: start;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--dark);
+    color: var(--muted);
+    text-align: center;
+    padding: 2rem;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+    border-top: 3px solid var(--gold);
+  }
+
+  footer span { color: var(--cream); }
+
+  /* ANIMATIONS */
+  .fade-in { animation: fadeIn 0.5s ease forwards; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; padding: 2rem 1.5rem; }
+    .hero-text h2 { font-size: 2.2rem; }
+    .header-inner { padding: 1.5rem; flex-wrap: wrap; gap: 1rem; }
+    .logo-area h1 { font-size: 2rem; }
+    .section { padding: 1.5rem; }
+    .phon-grid { grid-template-columns: 1fr; }
+    .quiz-options { grid-template-columns: 1fr; }
+    .expr-item { grid-template-columns: auto 1fr; }
+    .expr-level { display: none; }
+  }
+
+  .tip-box {
+    background: #fff8e1;
+    border-left: 4px solid var(--gold);
+    padding: 1rem 1.5rem;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+    color: var(--ink);
+  }
+
+  .tip-box strong {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-stripe"></div>
+  <div class="header-inner">
+    <div class="logo-area">
+      <h1>The <span>British</span> Way</h1>
+      <p>Aprenda Inglês Britânico do jeito certo</p>
+    </div>
+    <div class="flag">🇬🇧</div>
+  </div>
+</header>
+
+<nav>
+  <a class="active" onclick="showSection('home')">Início</a>
+  <a onclick="showSection('vocab')">Vocabulário</a>
+  <a onclick="showSection('pronunciation')">Pronúncia</a>
+  <a onclick="showSection('expressions')">Expressões</a>
+  <a onclick="showSection('quiz')">Quiz</a>
+</nav>
+
+<!-- HOME -->
+<div id="home" class="section active fade-in">
+  <div class="hero">
+    <div class="hero-text">
+      <h2>Fale inglês como um <em>verdadeiro</em> britânico</h2>
+      <p>Do sotaque de Londres às expressões do campo inglês — explore o inglês britânico em toda a sua riqueza, elegância e peculiaridade.</p>
+      <button class="btn-primary" onclick="showSection('vocab')">Começar agora →</button>
+    </div>
+    <div class="hero-card">
+      <div class="tag">Palavra do dia</div>
+      <div class="word">Blimey!</div>
+      <div class="phonetic">/ˈblaɪmi/ · exclamação</div>
+      <div class="definition">Expressão de surpresa ou espanto, muito usada na Grã-Bretanha. Equivale ao nosso "Nossa!" ou "Meu Deus!"</div>
+      <div class="example">"Blimey, that's a lot of tea!" — Nossa, que quantidade de chá!</div>
+    </div>
+  </div>
+</div>
+
+<!-- VOCABULARY -->
+<div id="vocab" class="section fade-in">
+  <div class="section-title">Vocabulário Britânico</div>
+  <div class="section-subtitle">Palavras que os americanos não usam</div>
+
+  <div class="tip-box">
+    <strong>💡 Dica</strong>
+    O inglês britânico tem muitas palavras diferentes do americano. Aqui você aprende o vocabulário usado no Reino Unido.
+  </div>
+
+  <div class="vocab-grid">
+    <div class="vocab-card">
+      <div class="cat casual">Casual</div>
+      <div class="brit">Mate</div>
+      <div class="amer">🇺🇸 Buddy / Dude</div>
+      <div class="meaning">Amigo, colega. Usado com muita frequência no dia a dia britânico.</div>
+    </div>
+    <div class="vocab-card">
+      <div class="cat slang">Slang</div>
+      <div class="brit">Cheeky</div>
+      <div class="amer">🇺🇸 Sassy / Bold</div>
+      <div class="meaning">Atrevido, malandro de um jeito simpático. "A cheeky pint" = uma cervejinha.</div>
+    </div>
+    <div class="vocab-card">
+      <div class="cat casual">Casual</div>
+      <div class="brit">Fortnight</div>
+      <div class="amer">🇺🇸 Two weeks</div>
+      <div class="meaning">Duas semanas. Muito usado no cotidiano britânico.</div>
+    </div>
+    <div class="vocab-card">
+      <div class="cat formal">Formal</div>
+      <div class="brit">Queue</div>
+      <div class="amer">🇺🇸 Line</div>
+      <div class="meaning">Fila. Os britânicos são famosos por adorar fazer fila ordeiramente.</div>
+    </div>
+    <div class="vocab-card">
+      <div class="cat casual">Casual</div>
+      <div class="brit">Biscuit</div>
+      <div class="amer">🇺🇸 Cookie</div>
+      <div class="meaning">Biscoito. No Reino Unido, "cookie" só se refere às versões com gotas de chocolate.</div>
+    </div>
+    <div class="vocab-card">
+      <div class="cat slang">Slang</div>
+      <div class="brit">Gutted</div>
+      <div class="amer">🇺🇸 Devastated</div>
+      <div class="meaning">Arrasado, muito desapontado. "I was absolutely gutted!" = Fiquei arrasado!</div>
+    </div>
+    <div class="vocab-card">
+      <div class="cat casual">Casual</div>
+      <div class="brit">Rubbish</div>
+      <div class="amer">🇺🇸 Trash / Garbage</div>
+      <div class="meaning">Lixo, ou algo sem valor. "That's rubbish!" = Que besteira!/Que lixo!</div>
+    </div>
+    <div class="vocab-card">
+      <div class="cat casual">Casual</div>
+      <div class="brit">Flat</div>
+      <div class="amer">🇺🇸 Apartment</div>
+      <div class="meaning">Apartamento. "I live in a flat in London" = Moro num apartamento em Londres.</div>
+    </div>
+    <div class="vocab-card">
+      <div class="cat slang">Slang</div>
+      <div class="brit">Brilliant</div>
+      <div class="amer">🇺🇸 Awesome / Great</div>
+      <div class="meaning">Incrível, ótimo! Muito mais usado no Reino Unido do que nos EUA.</div>
+    </div>
+    <div class="vocab-card">
+      <div class="cat formal">Formal</div>
+      <div class="brit">Autumn</div>
+      <div class="amer">🇺🇸 Fall</div>
+      <div class="meaning">Outono. Os britânicos sempre dizem "autumn", raramente "fall".</div>
+    </div>
+    <div class="vocab-card">
+      <div class="cat casual">Casual</div>
+      <div class="brit">Lorry</div>
+      <div class="amer">🇺🇸 Truck</div>
+      <div class="meaning">Caminhão. "A lorry driver" = um caminhoneiro.</div>
+    </div>
+    <div class="vocab-card">
+      <div class="cat slang">Slang</div>
+      <div class="brit">Knackered</div>
+      <div class="amer">🇺🇸 Exhausted</div>
+      <div class="meaning">Exausto, destruído de cansaço. "I'm absolutely knackered!" = Estou morto de cansaço!</div>
+    </div>
+  </div>
+</div>
+
+<!-- PRONUNCIATION -->
+<div id="pronunciation" class="section fade-in">
+  <div class="section-title">Pronúncia Britânica</div>
+  <div class="section-subtitle">O sotaque que faz toda a diferença</div>
+
+  <div class="tip-box">
+    <strong>🎙️ Sobre o Received Pronunciation (RP)</strong>
+    O sotaque britânico "padrão" é chamado de RP — o sotaque da BBC e da família real. É o mais estudado e reconhecido mundialmente.
+  </div>
+
+  <div class="phon-grid">
+    <div class="phon-card">
+      <h3>🔤 Vogais Diferentes</h3>
+      <div class="phon-row">
+        <span class="phon-brit">Bath</span>
+        <span class="phon-ipa">/bɑːθ/</span>
+        <span class="phon-us">US: /bæθ/</span>
+      </div>
+      <div class="phon-row">
+        <span class="phon-brit">Dance</span>
+        <span class="phon-ipa">/dɑːns/</span>
+        <span class="phon-us">US: /dæns/</span>
+      </div>
+      <div class="phon-row">
+        <span class="phon-brit">Water</span>
+        <span class="phon-ipa">/ˈwɔːtə/</span>
+        <span class="phon-us">US: /ˈwɑːɾər/</span>
+      </div>
+      <div class="phon-row">
+        <span class="phon-brit">Car</span>
+        <span class="phon-ipa">/kɑː/</span>
+        <span class="phon-us">US: /kɑːr/</span>
+      </div>
+      <div class="phon-row">
+        <span class="phon-brit">Bird</span>
+        <span class="phon-ipa">/bɜːd/</span>
+        <span class="phon-us">US: /bɜːrd/</span>
+      </div>
+    </div>
+
+    <div class="phon-card">
+      <h3>🇬🇧 Regras-Chave</h3>
+      <div class="phon-row" style="flex-direction:column; align-items:flex-start; gap:0.3rem;">
+        <span class="phon-brit">Sem R no final</span>
+        <span class="phon-us">O "r" após vogais não é pronunciado. "Car" = /kɑː/</span>
+      </div>
+      <div class="phon-row" style="flex-direction:column; align-items:flex-start; gap:0.3rem;">
+        <span class="phon-brit">T mais nítido</span>
+        <span class="phon-us">"Better" é /ˈbetə/, nunca /ˈbeɾər/ como no americano</span>
+      </div>
+      <div class="phon-row" style="flex-direction:column; align-items:flex-start; gap:0.3rem;">
+        <span class="phon-brit">Sílaba tônica</span>
+        <span class="phon-us">"GArage" (UK) vs "gaRAGE" (US). Acento muda!</span>
+      </div>
+      <div class="phon-row" style="flex-direction:column; align-items:flex-start; gap:0.3rem;">
+        <span class="phon-brit">"A" longo</span>
+        <span class="phon-us">Em palavras como "ask, past, last" o "a" soa como /ɑː/</span>
+      </div>
+    </div>
+
+    <div class="phon-card">
+      <h3>📋 Palavras Armadilha</h3>
+      <div class="phon-row">
+        <span class="phon-brit">Schedule</span>
+        <span class="phon-ipa">/ˈʃedjuːl/</span>
+        <span class="phon-us">US: /ˈskedʒuːl/</span>
+      </div>
+      <div class="phon-row">
+        <span class="phon-brit">Herb</span>
+        <span class="phon-ipa">/hɜːb/</span>
+        <span class="phon-us">US: /ɜːrb/ (sem H!)</span>
+      </div>
+      <div class="phon-row">
+        <span class="phon-brit">Garage</span>
+        <span class="phon-ipa">/ˈɡærɑːʒ/</span>
+        <span class="phon-us">US: /ɡəˈrɑːʒ/</span>
+      </div>
+      <div class="phon-row">
+        <span class="phon-brit">Advertisement</span>
+        <span class="phon-ipa">/ədˈvɜːtɪsmənt/</span>
+        <span class="phon-us">US: /ˈædvərˌtaɪzmənt/</span>
+      </div>
+      <div class="phon-row">
+        <span class="phon-brit">Aluminium</span>
+        <span class="phon-ipa">/ˌæljʊˈmɪniəm/</span>
+        <span class="phon-us">US: Aluminum</span>
+      </div>
+    </div>
+
+    <div class="phon-card">
+      <h3>🗺️ Sotaques Regionais</h3>
+      <div class="phon-row" style="flex-direction:column; align-items:flex-start; gap:0.3rem;">
+        <span class="phon-brit">Cockney (Londres)</span>
+        <span class="phon-us">Troca "th" por "f": "three" = "free"</span>
+      </div>
+      <div class="phon-row" style="flex-direction:column; align-items:flex-start; gap:0.3rem;">
+        <span class="phon-brit">Scouse (Liverpool)</span>
+        <span class="phon-us">Muito musical, vogais abertas, "k" suave</span>
+      </div>
+      <div class="phon-row" style="flex-direction:column; align-items:flex-start; gap:0.3rem;">
+        <span class="phon-brit">Geordie (Newcastle)</span>
+        <span class="phon-us">"Brown" soa como "broon", ritmo único</span>
+      </div>
+      <div class="phon-row" style="flex-direction:column; align-items:flex-start; gap:0.3rem;">
+        <span class="phon-brit">RP (BBC English)</span>
+        <span class="phon-us">O padrão ensinado — claro, neutro e elegante</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- EXPRESSIONS -->
+<div id="expressions" class="section fade-in">
+  <div class="section-title">Expressões Britânicas</div>
+  <div class="section-subtitle">Frases que todo britânico usa</div>
+
+  <div class="tip-box">
+    <strong>🍵 Contexto Cultural</strong>
+    Os britânicos são conhecidos pela ironia, pelo understatement (minimizar as coisas) e pela educação extrema. Essas expressões refletem isso!
+  </div>
+
+  <div class="expr-list">
+    <div class="expr-item">
+      <div class="expr-num">01</div>
+      <div>
+        <div class="expr-text">It's not my cup of tea</div>
+        <div class="expr-meaning">Não é bem o meu estilo / Não é para mim</div>
+        <div class="expr-example">"Horror films? They're not really my cup of tea." — Filmes de terror? Não são bem meu estilo.</div>
+      </div>
+      <div class="expr-level">Cotidiano</div>
+    </div>
+
+    <div class="expr-item">
+      <div class="expr-num">02</div>
+      <div>
+        <div class="expr-text">Keep calm and carry on</div>
+        <div class="expr-meaning">Mantenha a calma e continue em frente</div>
+        <div class="expr-example">Expressão da cultura britânica — reagir com serenidade às dificuldades.</div>
+      </div>
+      <div class="expr-level">Cultural</div>
+    </div>
+
+    <div class="expr-item">
+      <div class="expr-num">03</div>
+      <div>
+        <div class="expr-text">Bob's your uncle</div>
+        <div class="expr-meaning">"E pronto!" / "Simples assim!"</div>
+        <div class="expr-example">"Just press this button and Bob's your uncle!" — Basta apertar este botão e pronto!</div>
+      </div>
+      <div class="expr-level">Slang</div>
+    </div>
+
+    <div class="expr-item">
+      <div class="expr-num">04</div>
+      <div>
+        <div class="expr-text">It's a bit dodgy</div>
+        <div class="expr-meaning">É um pouco suspeito / duvidoso</div>
+        <div class="expr-example">"That restaurant looks a bit dodgy to me." — Esse restaurante parece um pouco suspeito.</div>
+      </div>
+      <div class="expr-level">Cotidiano</div>
+    </div>
+
+    <div class="expr-item">
+      <div class="expr-num">05</div>
+      <div>
+        <div class="expr-text">I'm over the moon</div>
+        <div class="expr-meaning">Estou nas nuvens / Estou muito feliz</div>
+        <div class="expr-example">"I got the job! I'm absolutely over the moon!" — Consegui o emprego! Estou nas nuvens!</div>
+      </div>
+      <div class="expr-level">Cotidiano</div>
+    </div>
+
+    <div class="expr-item">
+      <div class="expr-num">06</div>
+      <div>
+        <div class="expr-text">Cheers!</div>
+        <div class="expr-meaning">Obrigado! / Saúde! / Tchau!</div>
+        <div class="expr-example">Palavra coringa britânica. Pode ser usada em vários contextos.</div>
+      </div>
+      <div class="expr-level">Essential</div>
+    </div>
+
+    <div class="expr-item">
+      <div class="expr-num">07</div>
+      <div>
+        <div class="expr-text">You're taking the mickey</div>
+        <div class="expr-meaning">Você está me tirando / Está brincando comigo</div>
+        <div class="expr-example">"£20 for a sandwich? You're taking the mickey!" — £20 por um sanduíche? Tá me tirando!</div>
+      </div>
+      <div class="expr-level">Slang</div>
+    </div>
+
+    <div class="expr-item">
+      <div class="expr-num">08</div>
+      <div>
+        <div class="expr-text">It's gone pear-shaped</div>
+        <div class="expr-meaning">Deu errado / As coisas desandaram</div>
+        <div class="expr-example">"The whole project has gone a bit pear-shaped." — O projeto todo desandou.</div>
+      </div>
+      <div class="expr-level">Cotidiano</div>
+    </div>
+  </div>
+</div>
+
+<!-- QUIZ -->
+<div id="quiz" class="section fade-in">
+  <div class="section-title">Quiz Britânico</div>
+  <div class="section-subtitle">Teste seus conhecimentos</div>
+
+  <div class="quiz-container">
+    <div class="quiz-progress" id="quizProgress"></div>
+
+    <div id="quizArea">
+      <div class="quiz-question">
+        <h3 id="qWord"></h3>
+        <p id="qInstruction"></p>
+      </div>
+      <div class="quiz-options" id="quizOptions"></div>
+      <div class="quiz-feedback" id="quizFeedback"></div>
+      <button class="btn-next" id="btnNext" onclick="nextQuestion()">Próxima →</button>
+    </div>
+
+    <div id="quizResult" style="display:none">
+      <div class="score-display">
+        <div class="score-num" id="scoreNum">0/0</div>
+        <h3 id="scoreTitle">Resultado</h3>
+        <p id="scoreMsg"></p>
+        <button class="btn-primary" onclick="restartQuiz()">Tentar Novamente</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span>The British Way</span> · Aprenda Inglês Britânico · Feito com ☕ e muito chá
+</footer>
+
+<script>
+  // NAV
+  function showSection(id) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    document.getElementById(id).classList.add('fade-in');
+    event.target.classList.add('active');
+    if (id === 'quiz') initQuiz();
+  }
+
+  // QUIZ DATA
+  const questions = [
+    {
+      word: "Mate",
+      instruction: "O que significa esta palavra britânica?",
+      options: ["Chefe / Gerente", "Amigo / Colega", "Companheiro de viagem", "Professor"],
+      correct: 1,
+      explanation: "'Mate' é uma das palavras mais usadas no Reino Unido para chamar um amigo. Ex: 'Cheers, mate!'"
+    },
+    {
+      word: "Fortnight",
+      instruction: "Quanto tempo é um 'fortnight'?",
+      options: ["Uma semana", "Dez dias", "Duas semanas", "Um mês"],
+      correct: 2,
+      explanation: "'Fortnight' significa exatamente duas semanas. Muito usado no cotidiano britânico!"
+    },
+    {
+      word: "Gutted",
+      instruction: "Se alguém está 'gutted', como ele se sente?",
+      options: ["Feliz e animado", "Com fome", "Completamente arrasado", "Com raiva"],
+      correct: 2,
+      explanation: "'Gutted' significa estar muito desapontado ou arrasado. Ex: 'I was gutted when we lost the match.'"
+    },
+    {
+      word: "Blimey!",
+      instruction: "Quando um britânico diz 'Blimey!', ele está...",
+      options: ["Pedindo licença", "Expressando surpresa", "Pedindo ajuda", "Se despedindo"],
+      correct: 1,
+      explanation: "'Blimey!' é uma exclamação de surpresa ou espanto. Equivale a 'Nossa!' ou 'Caramba!' em português."
+    },
+    {
+      word: "Queue",
+      instruction: "O que os britânicos chamam de 'queue'?",
+      options: ["Pergunta", "Café da manhã", "Fila", "Reunião"],
+      correct: 2,
+      explanation: "'Queue' é a palavra britânica para 'fila'. Os britânicos são famosos por fazer fila com muita paciência!"
+    },
+    {
+      word: "Cheeky",
+      instruction: "Qual o melhor equivalente em português para 'cheeky'?",
+      options: ["Tímido e reservado", "Atrevido de jeito simpático", "Muito educado", "Preguiçoso"],
+      correct: 1,
+      explanation: "'Cheeky' descreve algo ou alguém atrevido de um jeito divertido. Ex: 'a cheeky smile' = um sorriso maroto."
+    },
+    {
+      word: "Bob's your uncle",
+      instruction: "O que significa a expressão 'Bob's your uncle'?",
+      options: ["Tenho um tio chamado Bob", "E pronto! / Simples assim!", "Bob é seu familiar", "Uma história familiar"],
+      correct: 1,
+      explanation: "É uma expressão que significa 'e está feito!' ou 'simples assim!'. Ex: 'Press this and Bob's your uncle!'"
+    },
+    {
+      word: "Knackered",
+      instruction: "Se você está 'knackered', você está...",
+      options: ["Animadíssimo", "Morto de cansaço", "Com fome", "Irritado"],
+      correct: 1,
+      explanation: "'Knackered' significa estar exausto, destruído de cansaço. 'I'm absolutely knackered!' = Estou morto!"
+    }
+  ];
+
+  let currentQ = 0;
+  let score = 0;
+  let answered = false;
+
+  function initQuiz() {
+    currentQ = 0;
+    score = 0;
+    answered = false;
+    document.getElementById('quizResult').style.display = 'none';
+    document.getElementById('quizArea').style.display = 'block';
+    renderQuestion();
+  }
+
+  function renderProgress() {
+    const prog = document.getElementById('quizProgress');
+    prog.innerHTML = '';
+    questions.forEach((_, i) => {
+      const dot = document.createElement('div');
+      dot.className = 'progress-dot' + (i < currentQ ? ' done' : i === currentQ ? ' current' : '');
+      prog.appendChild(dot);
+    });
+  }
+
+  function renderQuestion() {
+    const q = questions[currentQ];
+    document.getElementById('qWord').textContent = q.word;
+    document.getElementById('qInstruction').textContent = q.instruction;
+    const opts = document.getElementById('quizOptions');
+    opts.innerHTML = '';
+    q.options.forEach((opt, i) => {
+      const btn = document.createElement('button');
+      btn.className = 'quiz-option';
+      btn.textContent = opt;
+      btn.onclick = () => selectAnswer(i);
+      opts.appendChild(btn);
+    });
+    document.getElementById('quizFeedback').className = 'quiz-feedback';
+    document.getElementById('quizFeedback').textContent = '';
+    document.getElementById('btnNext').className = 'btn-next';
+    answered = false;
+    renderProgress();
+  }
+
+  function selectAnswer(idx) {
+    if (answered) return;
+    answered = true;
+    const q = questions[currentQ];
+    const opts = document.querySelectorAll('.quiz-option');
+    const fb = document.getElementById('quizFeedback');
+    const btn = document.getElementById('btnNext');
+
+    opts.forEach((opt, i) => {
+      if (i === q.correct) opt.classList.add('correct');
+      else if (i === idx && i !== q.correct) opt.classList.add('wrong');
+      opt.onclick = null;
+    });
+
+    if (idx === q.correct) {
+      score++;
+      fb.className = 'quiz-feedback correct show';
+      fb.textContent = '✓ Correto! ' + q.explanation;
+    } else {
+      fb.className = 'quiz-feedback wrong show';
+      fb.textContent = '✗ Quase! ' + q.explanation;
+    }
+
+    btn.className = 'btn-next show';
+  }
+
+  function nextQuestion() {
+    currentQ++;
+    if (currentQ >= questions.length) {
+      showResult();
+    } else {
+      renderQuestion();
+    }
+  }
+
+  function showResult() {
+    document.getElementById('quizArea').style.display = 'none';
+    document.getElementById('quizResult').style.display = 'block';
+    document.getElementById('scoreNum').textContent = score + '/' + questions.length;
+
+    const pct = score / questions.length;
+    let title, msg;
+    if (pct === 1) { title = "Perfeito, old chap!"; msg = "Pontuação máxima! Você é praticamente britânico."; }
+    else if (pct >= 0.75) { title = "Brilliant!"; msg = "Excelente resultado! Seu inglês britânico está muito bom."; }
+    else if (pct >= 0.5) { title = "Not bad, mate!"; msg = "Bom resultado! Continue estudando e você chegará lá."; }
+    else { title = "Keep calm and study on!"; msg = "Continue praticando! Reveja o vocabulário e tente novamente."; }
+
+    document.getElementById('scoreTitle').textContent = title;
+    document.getElementById('scoreMsg').textContent = msg;
+    renderProgress();
+  }
+
+  function restartQuiz() {
+    initQuiz();
+  }
+
+  // init
+  initQuiz();
+</script>
+</body>
+</html>
